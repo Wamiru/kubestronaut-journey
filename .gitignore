@@ -1,0 +1,4 @@
+# local junk
+*.log
+*.tmp
+.DS_Store
