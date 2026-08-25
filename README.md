@@ -8,7 +8,7 @@ My hands-on path from Kubernetes fundamentals to all five CNCF certifications
 
 ## Progress
 - [x] 01 — Pods
-- [ ] 02 — Deployments
+- [x] 02 — Deployments
 - [ ] 03 — Services
 - [ ] 04 — ConfigMaps & Secrets
 - [ ] 05 — Namespaces
